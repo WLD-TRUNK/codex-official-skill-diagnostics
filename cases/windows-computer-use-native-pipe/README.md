@@ -72,4 +72,3 @@ This looks closer to a feature/runtime injection problem than a missing plugin p
 ## Files
 
 - [issue-packet.md](issue-packet.md): public issue/comment draft.
-- [redaction-checklist.md](redaction-checklist.md): release checklist before posting.
